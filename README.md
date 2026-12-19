@@ -172,47 +172,67 @@ Secure Coding • Authentication • API Integration
 
 ---
 
+
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=prasanthraja097&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthraja097&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=prasanthraja097&theme=tokyonight&hide_border=true" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=prasanthraja097&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=false&border_color=30384d&border_radius=10&rank_icon=github" width="48%" height="195" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthraja097&layout=compact&langs_count=6&theme=tokyonight&hide_border=false&border_color=30384d&border_radius=10" width="48%" height="195" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=prasanthraja097&theme=tokyonight&hide_border=false&border=30384d&border_radius=10&card_width=850" width="97%" alt="GitHub Streak" />
+
+</div>
+
+---
 
 ## 📈 Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=prasanthraja097&theme=tokyo-night&hide_border=true)](https://github.com/prasanthraja097)
+<div align="center">
+
+<a href="https://github.com/prasanthraja097">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=prasanthraja097&bg_color=1a1b27&color=7aa2f7&line=7aa2f7&point=bb9af7&area=true&area_color=7aa2f7&hide_border=true&radius=10" width="97%" alt="GitHub Contribution Activity" />
+</a>
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/7aa2f7/prasanthraja097" width="97%" alt="GitHub Contribution Calendar" />
+
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://linkedin.com/in/prasanth-r-254335241">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:prasanthraja097@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/prasanthraja097">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
----
+<a href="https://linkedin.com/in/prasanth-r-254335241">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:prasanthraja097@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://github.com/prasanthraja097">
+  <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
-<h3 align="center">
-  Code. Innovate. Automate. Scale.
-</h3>
+<br/><br/>
 
-<p align="center">
-  Building intelligent software for a smarter future.
-</p>
+<img src="https://komarev.com/ghpvc/?username=prasanthraja097&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/prasanthraja097?label=Followers&style=for-the-badge&color=7aa2f7&logo=github" alt="GitHub Followers" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:38BDF8&height=120&section=footer" />
-</p>
+<br/>
+
+### 💡 Code. Innovate. Automate. Scale.
+
+*Building intelligent software for a smarter future.*
+
+<br/>
+
+**⭐ Thanks for visiting my profile!**
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=120&section=footer" width="100%" />
