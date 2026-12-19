@@ -30,74 +30,101 @@ I'm a Full Stack Developer and AI Application Developer from India, passionate a
 
 ---
 
+
 ## 🛠️ Technical Skills
 
-### Programming Languages
+<table align="center">
+<tr>
+<td align="center" width="50%">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,php,py" />
-</p>
+### 💻 Programming Languages
 
-### Frontend Development
+<img src="https://skillicons.dev/icons?i=js,ts,php,py" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap" />
-</p>
+JavaScript • TypeScript • PHP • Python • SQL
 
-- React.js
-- React Native
-- TypeScript
-- Shadcn/UI
-- Responsive Web Development
+</td>
+<td align="center" width="50%">
 
-### Backend Development
+### 🎨 Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=laravel,nodejs,express,fastapi,flask" />
-</p>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap" />
 
-- REST API Development
-- Multi-Tenant Architecture
-- Authentication & Authorization
-- Role-Based Access Control
-- Third-Party API Integration
+React.js • React Native • Shadcn/UI
 
-### Databases
+</td>
+</tr>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis" />
-</p>
+<tr>
+<td align="center" width="50%">
 
-### AI & Agentic AI
+### ⚙️ Backend Development
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+<img src="https://skillicons.dev/icons?i=laravel,nodejs,express,fastapi,flask" />
 
-- AI Agent Development
-- LLM Integration
-- Prompt Engineering
-- Multi-Agent Systems
-- Intelligent Workflow Automation
+Laravel • Node.js • Express.js • FastAPI • Flask
 
-### Cloud & DevOps
+</td>
+<td align="center" width="50%">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux,githubactions,jenkins" />
-</p>
+### 🗄️ Databases
 
-- AWS EC2 & S3
-- Containerized Applications
-- CI/CD Pipelines
-- Production Deployment
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis" />
 
-### Development Tools
+MySQL • PostgreSQL • MongoDB • SQLite • Redis
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
-</p>
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+### 🤖 AI & Agentic AI
+
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge" />
+
+AI Agents • LLM Integration • Prompt Engineering • Automation
+
+</td>
+<td align="center" width="50%">
+
+### ☁️ Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux,githubactions,jenkins&perline=3" />
+
+AWS EC2 • S3 • Docker • CI/CD • Linux
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+### 🔧 Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
+
+Git • GitHub • Postman • VS Code
+
+</td>
+<td align="center" width="50%">
+
+### 🔐 Architecture & Security
+
+<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RBAC-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Multi_Tenant-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Cybersecurity-E34F26?style=for-the-badge" />
+
+Secure Coding • Authentication • API Integration
+
+</td>
+</tr>
+</table>
+
 
 ---
 
